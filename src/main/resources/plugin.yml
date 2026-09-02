@@ -1,8 +1,8 @@
-name: ExplosiveSheep
+name: "ExplosiveSheep"
 version: '${project.version}'
-main: net.brasscord.plugins.exsheep.ExSheep
-api-version: 1.19
-prefix: shep
-authors: [ Soul ]
-description: Don't question the name. It means it means. Just trust me bro. I'm an Expert.
-website: https://github.com/YeetAtTheBluWolf/Explosive-Sheep
+main: "net.brasscord.plugins.exsheep.ExSheep"
+api-version: 26.2
+prefix: "shep"
+authors: [ "Soul" ]
+description: "Explosive Sheep. There is nothing more to it."
+website: "https://github.com/YeetAtTheBluWolf/Explosive-Sheep"
