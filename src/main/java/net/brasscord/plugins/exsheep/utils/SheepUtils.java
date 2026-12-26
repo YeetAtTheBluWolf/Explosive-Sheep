@@ -1,15 +1,18 @@
 package net.brasscord.plugins.exsheep.utils;
 
+import java.util.concurrent.ThreadLocalRandom;
+
 import org.bukkit.entity.Entity;
+import org.bukkit.entity.Sheep;
 
 public class SheepUtils {
 
     public static boolean isSheep(Entity entity) {
-        return entity instanceof org.bukkit.entity.Sheep;
+        return entity instanceof Sheep;
     }
 
     public static boolean coinFlip() {
-        return (int) (Math.random() * 2) == 1;
+        return ThreadLocalRandom.current().nextInt(2) == 1;
     }
 
 }
